@@ -29,12 +29,12 @@ Couldn't judge from photos: hairline cracks/crazing (dim photos), tiny rim chips
 
 | Platform | Status | Link | Listed on |
 |---|---|---|---|
-| Facebook Marketplace | waiting for computer | | |
-| Nextdoor | waiting for computer | | |
-| Craigslist | waiting for computer | | |
-| OfferUp | waiting for computer | | |
-| Mercari | waiting for computer | | |
-| eBay | waiting for computer | | |
+| Facebook Marketplace | posting | | |
+| Nextdoor | posting | | |
+| Craigslist | posting | | |
+| OfferUp | posting | | |
+| Mercari | skipped (local $3 item) | | |
+| eBay | skipped (under $15) | | |
 
 ## Pricing notes
 
