@@ -29,12 +29,12 @@ Couldn't judge from photos: hairline cracks/crazing (dim photos), tiny rim chips
 
 | Platform | Status | Link | Listed on |
 |---|---|---|---|
-| Facebook Marketplace | waiting for computer | | |
-| Nextdoor | waiting for computer | | |
-| Craigslist | waiting for computer | | |
-| OfferUp | waiting for computer | | |
-| Mercari | waiting for computer | | |
-| eBay | waiting for computer | | |
+| Facebook Marketplace | blocked: FB daily limit for new profiles, saved as draft | | |
+| Nextdoor | live | https://nextdoor.com/for_sale_and_free/bb9d37fa-261d-46db-83bc-bbc6e3f60d4c/ | 2026-12-01 |
+| Craigslist | live | https://denver.craigslist.org/hsh/d/denver-ikea-white-porcelain-coffee-mug/8008972086.html | 2026-12-01 |
+| OfferUp | blocked: email code verification (XIII) | | |
+| Mercari | skipped (local $3 item) | | |
+| eBay | skipped (under $15) | | |
 
 ## Pricing notes
 
