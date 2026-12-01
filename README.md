@@ -4,7 +4,7 @@ XIII's system for turning a photo of an item into live listings on every marketp
 
 ## How it works
 
-1. **Snap** – XIII sends photos of an item in the Secondhand Seller project chat (Claude mobile app is fine). Photos alone are enough; a note is optional.
+1. **Snap** – XIII sends photos of an item in the Secondhand Seller project chat (Claude mobile app is fine). Photos alone are enough; a note is optional. If Claude can't judge condition from them, it asks for specific extra shots.
 2. **Draft** – Claude judges the item's condition and price from the photos (and local comps), then creates `items/<date>-<slug>/item.md` from `templates/item.md` with title, price, minimum price, description, category, and the list of platforms. Status: `draft`.
 3. **Approve** – Claude posts the draft in chat. XIII edits ("make it $60", "drop eBay") or says **"OK to post"**. Status: `approved`. Nothing is ever posted before this.
 4. **Post** – At the computer, Claude in Chrome opens each platform (already signed in) and posts using `playbooks/<platform>.md`. Each live link is recorded in `item.md`. Status: `listed`.
