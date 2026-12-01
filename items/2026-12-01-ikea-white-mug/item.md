@@ -1,6 +1,6 @@
 ---
 title: "IKEA White Porcelain Coffee Mug, Wide Tapered Cappuccino Style"
-status: approved       # draft | approved | listed | pending-pickup | sold | withdrawn
+status: withdrawn      # draft | approved | listed | pending-pickup | sold | withdrawn
 price: 3
 min_price: 2           # lowest offer Claude may accept without asking
 category: "Home & Kitchen / Dinnerware"
@@ -29,10 +29,10 @@ Couldn't judge from photos: hairline cracks/crazing (dim photos), tiny rim chips
 
 | Platform | Status | Link | Listed on |
 |---|---|---|---|
-| Facebook Marketplace | blocked: FB daily limit for new profiles, saved as draft | | |
-| Nextdoor | live | https://nextdoor.com/for_sale_and_free/bb9d37fa-261d-46db-83bc-bbc6e3f60d4c/ | 2026-12-01 |
-| Craigslist | live | https://denver.craigslist.org/hsh/d/denver-ikea-white-porcelain-coffee-mug/8008972086.html | 2026-12-01 |
-| OfferUp | blocked: email code verification (XIII) | | |
+| Facebook Marketplace | draft gone, nothing live (checked 2026-12-01) | | |
+| Nextdoor | deleted 2026-12-01 | ~~https://nextdoor.com/for_sale_and_free/bb9d37fa-261d-46db-83bc-bbc6e3f60d4c/~~ | 2026-12-01 |
+| Craigslist | deleted 2026-12-01 | ~~https://denver.craigslist.org/hsh/d/denver-ikea-white-porcelain-coffee-mug/8008972086.html~~ | 2026-12-01 |
+| OfferUp | had gone live; archived/unlisted 2026-12-01 (web has no delete; delete from app Archived tab) | | 2026-12-01 |
 | Mercari | skipped (local $3 item) | | |
 | eBay | skipped (under $15) | | |
 
@@ -44,3 +44,7 @@ Couldn't judge from photos: hairline cracks/crazing (dim photos), tiny rim chips
 ## Buyers
 
 ## Pick-up
+
+## Withdrawn
+
+2026-12-01: XIII tapped Delete everywhere in the Seller Desk. Taken down on Craigslist, Nextdoor, OfferUp (archived); Facebook draft already gone. Removed from the desk.
