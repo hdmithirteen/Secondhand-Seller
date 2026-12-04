@@ -28,12 +28,12 @@ Couldn't judge from photos: whether it's factory sealed (looks shrink-wrapped), 
 
 | Platform | Status | Link | Listed on |
 |---|---|---|---|
-| Facebook Marketplace | posting | | |
-| OfferUp | posting | | |
+| Facebook Marketplace | draft saved (new-profile daily limit) | facebook.com/marketplace/you/selling?state=DRAFT | |
+| OfferUp | waiting on XIII's OK in the run thread (Mac permission block) | | |
 | Craigslist | not selected in desk | | |
-| Nextdoor | posting | | |
-| Mercari | posting | | |
-| eBay | posting | | |
+| Nextdoor | waiting on XIII's OK in the run thread (Mac permission block) | | |
+| Mercari | waiting on XIII's OK in the run thread (Mac permission block) | | |
+| eBay | waiting on XIII's OK in the run thread (Mac permission block) | | |
 
 ## Pricing notes
 
