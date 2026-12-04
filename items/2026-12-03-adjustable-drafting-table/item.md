@@ -28,10 +28,10 @@ Couldn't judge from photos: dimensions, brand, whether knobs hold at every heigh
 
 | Platform | Status | Link | Listed on |
 |---|---|---|---|
-| Facebook Marketplace | blocked: FB daily limit for new profiles, retry tomorrow | | |
+| Facebook Marketplace | draft saved; still at FB new-profile daily limit (retried 2026-12-04 05:50 UTC). Publish from Your listings once it lifts | facebook.com/marketplace/you/selling | |
 | OfferUp | live | https://offerup.com/item/detail/49e3e5b8-54f6-3187-b988-80d182c6bf5b | 2026-12-03 |
 | Craigslist | live | https://denver.craigslist.org/fuo/d/denver-square-adjustable-height/8010642978.html | 2026-12-03 |
-| Nextdoor | live (visibility: Anyone) | https://nextdoor.com/for_sale_and_free/d8c6c902-01be-48ee-a1ea-4ca0e20c53f5/ | 2026-12-03 |
+| Nextdoor | live, but account suspended 2026-12-04 (real-name rule), may be hidden | https://nextdoor.com/for_sale_and_free/d8c6c902-01be-48ee-a1ea-4ca0e20c53f5/ | 2026-12-03 |
 | Mercari | skipped (local, no shipping) | | |
 | eBay | skipped (bulky, under ~$15 net) | | |
 

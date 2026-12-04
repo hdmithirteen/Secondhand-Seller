@@ -28,12 +28,12 @@ Couldn't judge from photos: whether it's factory sealed (looks shrink-wrapped), 
 
 | Platform | Status | Link | Listed on |
 |---|---|---|---|
-| Facebook Marketplace | draft saved (new-profile daily limit) | facebook.com/marketplace/you/selling?state=DRAFT | |
-| OfferUp | waiting on XIII's OK in the run thread (Mac permission block) | | |
+| Facebook Marketplace | draft saved; FB new-profile daily limit (retried 2026-12-04) | facebook.com/marketplace/you/selling | |
+| OfferUp | live | https://offerup.com/item/detail/5ad6b580-23ba-3b8b-bdc7-9e6a5d5d0e1c | 2026-12-03 |
 | Craigslist | not selected in desk | | |
-| Nextdoor | waiting on XIII's OK in the run thread (Mac permission block) | | |
-| Mercari | waiting on XIII's OK in the run thread (Mac permission block) | | |
-| eBay | waiting on XIII's OK in the run thread (Mac permission block) | | |
+| Nextdoor | blocked: account suspended (real-name rule), XIII must verify/edit name | | |
+| Mercari | blocked: needs phone verification + registered address | | |
+| eBay | draft 5247627920000 filled; List it needs XIII's passkey sign-in (Best Offer/local pickup not set) | | |
 
 ## Pricing notes
 
