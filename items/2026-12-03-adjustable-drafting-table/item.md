@@ -1,6 +1,6 @@
 ---
 title: "Square Adjustable Height Drafting Table"
-status: approved       # draft | approved | listed | pending-pickup | sold | withdrawn
+status: approved       # FB pending; draft | approved | listed | pending-pickup | sold | withdrawn
 price: 20
 min_price: 10          # set by XIII in Seller Desk
 category: "Furniture / Tables"
@@ -28,10 +28,10 @@ Couldn't judge from photos: dimensions, brand, whether knobs hold at every heigh
 
 | Platform | Status | Link | Listed on |
 |---|---|---|---|
-| Facebook Marketplace | posting | | |
-| OfferUp | posting | | |
-| Craigslist | posting | | |
-| Nextdoor | posting | | |
+| Facebook Marketplace | blocked: FB daily limit for new profiles, retry tomorrow | | |
+| OfferUp | live | https://offerup.com/item/detail/49e3e5b8-54f6-3187-b988-80d182c6bf5b | 2026-12-03 |
+| Craigslist | live | https://denver.craigslist.org/fuo/d/denver-square-adjustable-height/8010642978.html | 2026-12-03 |
+| Nextdoor | live (visibility: Anyone) | https://nextdoor.com/for_sale_and_free/d8c6c902-01be-48ee-a1ea-4ca0e20c53f5/ | 2026-12-03 |
 | Mercari | skipped (local, no shipping) | | |
 | eBay | skipped (bulky, under ~$15 net) | | |
 
